@@ -4,7 +4,6 @@ A small project exploring how Retrieval-Augmented Generation (RAG) can be used t
 
 The project takes book records from a CSV file, converts them into text representations, and generates embeddings using NVIDIA's embedding model. These embeddings are stored in a FAISS index, which makes it possible to find books based on the meaning of a query rather than just matching exact words.
 
-For example, instead of searching for a specific book title, you can enter something like `organic chemistry` and retrieve relevant books from the dataset.
 
 ## How it works
 
