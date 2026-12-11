@@ -120,4 +120,4 @@ Working on this project helped me understand how different parts of a RAG pipeli
 
 ## Note
 
-This project is an experimental implementation built around a notebook. It is intended for learning and exploring RAG concepts rather than serving as a production-ready search system.
+This project is an experimental implementation built around a notebook. It is intended for learning and exploring RAG .
