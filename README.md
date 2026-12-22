@@ -20,7 +20,7 @@ The workflow is divided into a few steps:
 
 ## Technologies used
 
-- Python
+- Python — Programming Language 
 - Pandas – Dataset handling
 - NumPy – Numerical operations
 - FAISS – Vector similarity search
