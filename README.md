@@ -7,8 +7,6 @@ The project takes book records from a CSV file, converts them into text represen
 
 ## How it works
 
-The workflow is divided into a few steps:
-
 1. **Load the dataset** – Read book information from a CSV file using Pandas.
 2. **Prepare the data** – Combine the author's name, book title, publisher, and publication year into a single text representation.
 3. **Generate embeddings** – Use NVIDIA's `nv-embedqa-e5-v5` model to convert the text into numerical vectors.
