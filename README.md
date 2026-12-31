@@ -1,6 +1,6 @@
 # RAG for CSV Data
 
-A small project exploring how Retrieval-Augmented Generation (RAG) can be used to search structured data using natural language.
+A project exploring how Retrieval-Augmented Generation (RAG) can be used to search structured data using natural language.
 
 The project takes book records from a CSV file, converts them into text representations, and generates embeddings using NVIDIA's embedding model. These embeddings are stored in a FAISS index, which makes it possible to find books based on the meaning of a query rather than just matching exact words.
 
